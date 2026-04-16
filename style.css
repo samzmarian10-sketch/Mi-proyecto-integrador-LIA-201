@@ -1,0 +1,183 @@
+/* --- ESTILOS GENERALES (Mismos colores) --- */
+body {
+    background-color: #fff5f8;
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #555;
+}
+
+header {
+    background-color: #d4eaf7;
+    padding: 40px 20px; 
+    text-align: center;
+    border-bottom: 5px solid #ffcfdf;
+}
+
+/* --- LOGO GIGANTE (Mismo estilo) --- */
+.logo-linea1 {
+    font-family: 'VT323', monospace;
+    font-size: 7rem; 
+    color: #333;
+    display: block;
+    letter-spacing: 10px;
+    line-height: 0.8;
+    text-transform: uppercase;
+}
+
+.logo-linea2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 4rem; 
+    color: #7a9cc6; 
+    display: block;
+    margin-top: -5px;
+}
+
+/* --- MENÚ SIMPLE (Con enlaces funcionales) --- */
+.menu-principal {
+    background: white;
+    padding: 15px 0;
+    margin-top: 25px;
+}
+
+.menu-principal ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+.menu-principal a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 1.1rem;
+    transition: 0.3s;
+}
+
+.menu-principal a:hover {
+    color: #ff4d6d;
+}
+
+/* --- ESTILOS DE LA PORTADA (Solo para index.html) --- */
+.portada-container {
+    text-align: center;
+    padding: 20px;
+    background-color: #fff; /* Opcional: fondo blanco para la foto */
+}
+
+.img-portada {
+    width: 100%; /* Ocupa todo el ancho */
+    max-width: 800px; /* Pero no se hace gigante */
+    border-radius: 20px;
+    margin: 20px auto;
+    display: block;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.intro-texto-portada {
+    font-style: italic;
+    font-size: 1.2rem;
+    color: #777;
+    margin-top: 20px;
+}
+
+/* --- ESTILOS DE PRODUCTOS (Para las otras páginas) --- */
+.contenedor-productos {
+    display: flex;
+    flex-wrap: wrap; /* Acomoda los cuadros en filas */
+    justify-content: center;
+    gap: 20px;
+    padding: 40px 20px;
+}
+
+.producto-card {
+    background: white;
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    width: 280px;
+    text-align: center;
+    border: 2px solid #ffcfdf;
+}
+
+.img-producto {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.precio {
+    color: #ff4d6d;
+    font-weight: bold;
+    font-size: 1.4rem;
+}
+
+.btn-ver {
+    background-color: #7a9cc6;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+.btn-ver:hover {
+    background-color: #ffcfdf;
+    transform: scale(1.05);
+}
+.portada-container {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.img-portada {
+    width: 100%;
+    max-width: 600px; /* Para que no se pixelee si es pequeña */
+    border-radius: 30px; /* Bordes redondeados como en tus fotos */
+    box-shadow: 0 15px 30px rgba(122, 156, 198, 0.3); /* Sombra azulita suave */
+    border: 5px solid white; /* Un marquito blanco elegante */
+}
+
+/* Para que las imágenes se vean bien y no rotas */
+.img-producto, .img-portada {
+    width: 100%;
+    border-radius: 10px;
+    display: block;
+}
+
+.img-producto {
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Estilo del menú desplegable */
+.dropdown {
+    position: relative;
+}
+
+.submenu {
+    display: none;
+    position: absolute;
+    background-color: white;
+    list-style: none;
+    padding: 10px;
+    border: 1px solid #ffcfdf;
+    z-index: 10;
+}
+
+.dropdown:hover .submenu {
+    display: block;
+}
+
+.submenu li a {
+    font-size: 0.8rem;
+    padding: 5px 0;
+    display: block;
+}
